@@ -1,0 +1,18 @@
+Arjun is an engineer at a power-grid supervision unit developing a system to
+evaluate the load condition of electric transformers installed in different
+zones.
+
+. the zone type
+. 1 for Residential Grid
+. 2 for Industrial Grid
+. 3 for High-Capacity Transit Grid
+. the transformer's current load value in kilowatts (kW).
+Each grid type has a predefined safe maximum load limit:
+. Residential Grid: 150 kW
+. Industrial Grid: 300 kW
+. High-Capacity Transit Grid: 500 kW
+The program should compare the current load with the zone's limit and
+categorize the transformer's condition as:
+. "Low" - if the current load is below the limit
+. "Optimal" - if the current load is equal to the limit
+. "High" - if the current load is above the limit
