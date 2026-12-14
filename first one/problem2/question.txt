@@ -1,0 +1,15 @@
+Problem Statement
+
+Ramu, a dedicated businessman who runs a cosmetic store, wants to analyze
+the financial performance of his business. He needs a program that reads the
+cost price and selling price of an item and determines whether he made a
+profit, a loss, or neither.
+
+Formulas:
+
+Profit = Selling Price - Cost Price (when the selling price is greater than the
+cost price)
+Loss = Cost Price - Selling Price (when the cost price is greater than the
+selling price)
+
+If both prices are equal, there is no profit or loss.
