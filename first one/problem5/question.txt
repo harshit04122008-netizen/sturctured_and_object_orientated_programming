@@ -1,0 +1,5 @@
+Problem Statement
+
+Antony is tasked with developing a program that takes an integer input and
+calculates the sum of its digits if the number is positive. If the input is zero or
+negative, the program should display "Invalid input".
