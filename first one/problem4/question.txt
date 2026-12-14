@@ -1,0 +1,9 @@
+Problem Statement
+
+Wilson needs to develop a program that calculates the sum of even and odd
+numbers separately within the range from 1 to N. Using looping and continue
+statements, the program iterates through each number and accumulates the
+sums.
+
+Finally, it displays the sums of even and odd numbers. Write a program to
+help Wison achieve the same.
